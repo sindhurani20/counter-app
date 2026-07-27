@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Counter App",
-    "slug": "counter-app",
+    "name": "Todo App",
+    "slug": "todo-app",
     "platforms": ["ios", "android", "web"],
     "version": "1.0.0",
     "orientation": "portrait",
